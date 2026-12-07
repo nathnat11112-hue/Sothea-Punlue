@@ -22090,7 +22090,7 @@ dp_sellmod_vip.include_router(vip_router)
 
 from collections import deque
 
-MAIN_CLONE_BOT_TOKEN = ""
+MAIN_CLONE_BOT_TOKEN = "9042871184:AAHixM0N5No-IllLutgRLVUAtHae5MKumuc"
 MAIN_CLONE_ADMIN_ID = 8824068178
 MAIN_CLONE_DB = "vben_clone_reseller.db"
 
